@@ -1,0 +1,17 @@
+{
+  "name": "tp2",
+  "version": "1.0.0",
+  "description": "Mini-gestionnaire de tâches TaskFlow (chapitre 2)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/test-erreurs.js",
+    "ts": "node --experimental-strip-types ts/demo.ts",
+    "ts:check": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
