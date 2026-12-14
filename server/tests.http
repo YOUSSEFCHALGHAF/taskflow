@@ -1,0 +1,44 @@
+### Santé
+GET http://localhost:3000/api/health
+
+### Liste des tâches
+GET http://localhost:3000/api/tasks
+
+### Filtre par statut
+GET http://localhost:3000/api/tasks?status=done
+
+### Recherche
+GET http://localhost:3000/api/tasks?q=routes
+
+### Tâche inexistante (404)
+GET http://localhost:3000/api/tasks/99
+
+### Créer une tâche (201)
+POST http://localhost:3000/api/tasks
+Content-Type: application/json
+
+{"title":"Créer le Router"}
+
+### Données invalides (422)
+POST http://localhost:3000/api/tasks
+Content-Type: application/json
+
+{"title":"ab","status":"fini"}
+
+### JSON cassé (400)
+POST http://localhost:3000/api/tasks
+Content-Type: application/json
+
+{"title":
+
+### Modifier (200)
+PATCH http://localhost:3000/api/tasks/4
+Content-Type: application/json
+
+{"status":"done"}
+
+### Supprimer (204)
+DELETE http://localhost:3000/api/tasks/4
+
+### Route inconnue (404)
+GET http://localhost:3000/api/inconnu
