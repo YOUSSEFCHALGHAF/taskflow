@@ -1,0 +1,276 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "TaskFlow API",
+    "collectionId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+    "dateExported": "2026-12-14T23:01:43.039Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Projets",
+            "containerId": "",
+            "created": "2026-12-14T23:01:08.470Z",
+            "sortNum": 10000
+        },
+        {
+            "_id": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Tâches",
+            "containerId": "",
+            "created": "2026-12-14T23:01:08.471Z",
+            "sortNum": 20000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "03808942-9477-418e-8324-c3bcfbb48852",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "",
+            "name": "Health",
+            "url": "{{baseUrl}}/health",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-14T23:01:08.470Z",
+            "modified": "2026-12-14T23:01:08.470Z",
+            "headers": []
+        },
+        {
+            "_id": "b3c64813-0210-4a5a-88aa-7bacce7e29dd",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Lister les projets",
+            "url": "{{baseUrl}}/projects",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-14T23:01:08.471Z",
+            "modified": "2026-12-14T23:01:08.471Z",
+            "headers": []
+        },
+        {
+            "_id": "a6ceecc8-fde6-4a32-be2c-5ee515260d2d",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Rechercher (?q=site)",
+            "url": "{{baseUrl}}/projects?q=site&status=active",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-14T23:01:08.472Z",
+            "modified": "2026-12-14T23:01:08.472Z",
+            "headers": []
+        },
+        {
+            "_id": "9fccab1c-9eed-4063-98ab-1507726929fa",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Créer un projet (201)",
+            "url": "{{baseUrl}}/projects",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2026-12-14T23:01:08.473Z",
+            "modified": "2026-12-14T23:01:08.473Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"name\": \"Nouveau projet\",",
+                    "  \"description\": \"Créé depuis Thunder Client\",",
+                    "  \"deadline\": \"2027-03-01\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "b7e0db79-40e7-442d-860e-cdb337878f18",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Créer invalide (422)",
+            "url": "{{baseUrl}}/projects",
+            "method": "POST",
+            "sortNum": 50000,
+            "created": "2026-12-14T23:01:08.474Z",
+            "modified": "2026-12-14T23:01:08.474Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"name\": \"ab\",",
+                    "  \"status\": \"fini\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "80b08cc2-7a47-4593-9681-d1facc734eb9",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Détail d’un projet",
+            "url": "{{baseUrl}}/projects/{{projectId}}",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2026-12-14T23:01:08.475Z",
+            "modified": "2026-12-14T23:01:08.475Z",
+            "headers": []
+        },
+        {
+            "_id": "6d3fa01f-e9f7-49e0-b56f-33fa326b9d12",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Modifier un projet",
+            "url": "{{baseUrl}}/projects/{{projectId}}",
+            "method": "PATCH",
+            "sortNum": 70000,
+            "created": "2026-12-14T23:01:08.476Z",
+            "modified": "2026-12-14T23:01:08.476Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"status\": \"archived\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "1a696eec-97a2-41e3-8be3-ddc31adc5cce",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "0134bc30-f0eb-4f72-8eb2-28470fda0c74",
+            "name": "Supprimer un projet (204)",
+            "url": "{{baseUrl}}/projects/{{projectId}}",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2026-12-14T23:01:08.477Z",
+            "modified": "2026-12-14T23:01:08.477Z",
+            "headers": []
+        },
+        {
+            "_id": "968b47c7-1145-4deb-8ccd-99a1cb5dd2c9",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Tâches d’un projet",
+            "url": "{{baseUrl}}/projects/{{projectId}}/tasks",
+            "method": "GET",
+            "sortNum": 90000,
+            "created": "2026-12-14T23:01:08.478Z",
+            "modified": "2026-12-14T23:01:08.478Z",
+            "headers": []
+        },
+        {
+            "_id": "0cbae119-a33a-44c3-a8f7-2ce4672055c4",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Tâches filtrées (?status=doing)",
+            "url": "{{baseUrl}}/projects/{{projectId}}/tasks?status=doing",
+            "method": "GET",
+            "sortNum": 100000,
+            "created": "2026-12-14T23:01:08.479Z",
+            "modified": "2026-12-14T23:01:08.479Z",
+            "headers": []
+        },
+        {
+            "_id": "0c008028-4bae-4c3b-9b84-277bb0f2be60",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Créer une tâche (201)",
+            "url": "{{baseUrl}}/projects/{{projectId}}/tasks",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2026-12-14T23:01:08.480Z",
+            "modified": "2026-12-14T23:01:08.480Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Rédiger la doc\",",
+                    "  \"priority\": \"high\",",
+                    "  \"dueDate\": \"2027-01-15\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "e4a9bb61-3e99-421e-b9b3-3489f22d66cb",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Détail d’une tâche",
+            "url": "{{baseUrl}}/tasks/{{taskId}}",
+            "method": "GET",
+            "sortNum": 120000,
+            "created": "2026-12-14T23:01:08.481Z",
+            "modified": "2026-12-14T23:01:08.481Z",
+            "headers": []
+        },
+        {
+            "_id": "116db75c-5db7-4e4f-a038-667d9a29968b",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Changer le statut",
+            "url": "{{baseUrl}}/tasks/{{taskId}}",
+            "method": "PATCH",
+            "sortNum": 130000,
+            "created": "2026-12-14T23:01:08.482Z",
+            "modified": "2026-12-14T23:01:08.482Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"status\": \"done\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "34fabca4-53fc-4142-a4ef-18aee893eb5f",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Supprimer une tâche (204)",
+            "url": "{{baseUrl}}/tasks/{{taskId}}",
+            "method": "DELETE",
+            "sortNum": 140000,
+            "created": "2026-12-14T23:01:08.483Z",
+            "modified": "2026-12-14T23:01:08.483Z",
+            "headers": []
+        },
+        {
+            "_id": "a1ce1129-dd83-4630-8878-5df570aa8f37",
+            "colId": "61e87446-b147-437c-b78d-bcd51ad40e0a",
+            "containerId": "e340c149-edc8-4114-9a2b-eced6c9e4a48",
+            "name": "Id invalide (422)",
+            "url": "{{baseUrl}}/tasks/123",
+            "method": "GET",
+            "sortNum": 150000,
+            "created": "2026-12-14T23:01:08.484Z",
+            "modified": "2026-12-14T23:01:08.484Z",
+            "headers": []
+        }
+    ],
+    "ref": "HdvfPEsKzWqYb0huUe803QnVqor43BVJ5Kua-WsBf-6RzKQrCyzACKAXqbZ7jO865JNpvt-fat5AZBPidHxXxQ"
+}
