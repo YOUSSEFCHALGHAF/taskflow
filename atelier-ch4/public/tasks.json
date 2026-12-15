@@ -1,0 +1,7 @@
+[
+  { "id": 1, "title": "Réviser le chapitre 3", "priority": "high", "done": true },
+  { "id": 2, "title": "Installer Vite et React", "priority": "medium", "done": true },
+  { "id": 3, "title": "Créer le composant Header", "priority": "medium", "done": false },
+  { "id": 4, "title": "Afficher la liste avec map()", "priority": "high", "done": false },
+  { "id": 5, "title": "Ajouter les filtres", "priority": "low", "done": false }
+]
